@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz Cumple Paola ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      font-family: 'Arial', sans-serif;
+      background: url('https://i.postimg.cc/YCmVw0dm/file-00000000d85c622fb4c62a53cc18c691.png') no-repeat center center/cover;
+      color: white;
+    }
+
+    .container {
+      background: rgba(0,0,0,0.6);
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 600px;
+    }
+
+    input {
+      padding: 10px;
+      border-radius: 10px;
+      border: none;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background: pink;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: 24px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Escribe tu nombre 🎂</h2>
+    <input type="text" id="nombre" placeholder="Tu nombre aquí...">
+    <button onclick="mostrarMensaje()">Enviar</button>
+    <h1 id="mensaje"></h1>
+  </div>
+
+  <!-- Aquí pones la música (reemplaza el link por el de tu canción) -->
+  <audio id="musica" autoplay loop>
+    <source src="AQUI_PEGA_EL_LINK_DE_TU_CANCION.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function mostrarMensaje() {
+      let nombre = document.getElementById("nombre").value.toLowerCase();
+      if (nombre === "paola") {
+        document.getElementById("mensaje").innerText = 
+          "Felicidades para la mejor novia del mundo, feliz cumpleaños mi princesa bella hermosa TE AMOOOOOOO ❤️ Pásala bien en tu día mi princesaa 👑 Espero que la pases super bien mi nena ❤️ Con mucho amor, tu peque ❤️‍🩹";
+        document.getElementById("musica").play();
+      } else {
+        document.getElementById("mensaje").innerText = "Este mensajito es solo para Paola 😉💕";
+      }
+    }
+  </script>
+</body>
+</html><!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
